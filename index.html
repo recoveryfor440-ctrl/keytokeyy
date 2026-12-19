@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Key to Key | Home Page — Buy, Rent &amp; Sell Properties Across India</title>
+  <meta name="description" content="Key to Key is a modern real estate website built with basic HTML and CSS. Browse verified homes to buy, rent, or sell across India.">
+  <meta property="og:title" content="Key to Key | Real Estate Marketplace">
+  <meta property="og:description" content="Discover verified residences in Mumbai, Bengaluru, Gurugram, Hyderabad, and Chennai.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar (Only the 7 Requested Links) -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand">Key to <span>Key</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home Page</a></li>
+          <li><a href="buy.html">Buy Properties</a></li>
+          <li><a href="rent.html">Rent Properties</a></li>
+          <li><a href="sell.html">Sell Properties</a></li>
+          <li><a href="property-details.html">Property Details</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Verified Indian Real Estate Marketplace</p>
+          <h1>Find Your Next Home <em>Across India.</em></h1>
+          <p>
+            Buy, sell, and rent verified apartments, gated villas, builder floors, and independent
+            houses in Mumbai, Bengaluru, Gurugram, Hyderabad, and Chennai.
+          </p>
+
+          <!-- Basic HTML Search Form (Submits to buy.html) -->
+          <div class="search-box">
+            <div class="search-tabs">
+              <a href="buy.html" class="active-tab">Buy Properties</a>
+              <a href="rent.html">Rent Properties</a>
+              <a href="sell.html">List a Property</a>
+            </div>
+            <form action="buy.html" method="get" class="search-form">
+              <div class="form-group">
+                <label for="hero-location">City or Neighborhood</label>
+                <input type="text" id="hero-location" name="location" placeholder="e.g. Bandra West, Indiranagar">
+              </div>
+              <div class="form-group">
+                <label for="hero-type">Property Type</label>
+                <select id="hero-type" name="type">
+                  <option value="all">All Property Types</option>
+                  <option value="apartment">Apartment / Flat</option>
+                  <option value="villa">Gated Villa</option>
+                  <option value="builder-floor">Builder Floor</option>
+                  <option value="independent-house">Independent House</option>
+                  <option value="plot">Plot / Land</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary">Search Homes</button>
+            </form>
+          </div>
+
+          <!-- Key Platform Metrics -->
+          <div class="stats-row">
+            <div class="stat-item">
+              <strong>4,800+</strong>
+              <span>Verified Listings</span>
+            </div>
+            <div class="stat-item">
+              <strong>&#8377;12,500 Cr+</strong>
+              <span>Transaction Volume</span>
+            </div>
+            <div class="stat-item">
+              <strong>99.8%</strong>
+              <span>Clear Title Deeds</span>
+            </div>
+            <div class="stat-item">
+              <strong>5 Cities</strong>
+              <span>Major Indian Hubs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Property Category -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Explore Categories</span>
+            <h2 class="section-title">Browse by Property Type</h2>
+          </div>
+          <a href="buy.html" class="text-link">View All Properties</a>
+        </div>
+
+        <div class="grid-4">
+          <a href="buy.html#bandra-card" class="category-card">
+            <img src="images/bandra-sky-suite.jpg" alt="Sea-facing luxury apartment interior in Mumbai">
+            <div class="category-overlay">
+              <h3>Luxury Apartments</h3>
+              <p>3 &amp; 4 BHK Sea-Facing Flats</p>
+            </div>
+          </a>
+          <a href="rent.html#indiranagar-card" class="category-card">
+            <img src="images/indiranagar-villa.jpg" alt="Contemporary gated garden villa in Bengaluru">
+            <div class="category-overlay">
+              <h3>Gated Villas</h3>
+              <p>Private Courtyards &amp; Gardens</p>
+            </div>
+          </a>
+          <a href="buy.html#gurugram-card" class="category-card">
+            <img src="images/gurugram-floor.jpg" alt="Modern builder floor exterior in Gurugram">
+            <div class="category-overlay">
+              <h3>Builder Floors</h3>
+              <p>Independent Low-Rise Living</p>
+            </div>
+          </a>
+          <a href="buy.html#hyderabad-card" class="category-card">
+            <img src="images/hyderabad-house.jpg" alt="Luxury hilltop house with swimming pool in Hyderabad">
+            <div class="category-overlay">
+              <h3>Independent Houses</h3>
+              <p>Spacious Family Estates</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Handpicked Collection</span>
+            <h2 class="section-title">Featured Properties</h2>
+          </div>
+          <a href="property-details.html" class="text-link">Explore Full Details</a>
+        </div>
+
+        <div class="grid-3">
+          <!-- Featured Card 1 -->
+          <article class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/bandra-sky-suite.jpg" alt="Sea-Facing Luxury Sky Suite at Bandra Promenade">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Sale · Apartment / Flat · Featured</p>
+              <h3 class="card-title">Sea-Facing Sky Suite, Bandra Promenade</h3>
+              <p class="card-price">&#8377;3.85 Cr</p>
+              <p class="card-specs">4 BHK · 4 Baths · 2,850 sq ft</p>
+              <div class="card-footer">
+                <span class="card-location">Bandra West, Mumbai</span>
+                <a href="property-details.html#bandra-suite" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Card 2 -->
+          <article class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/indiranagar-villa.jpg" alt="Contemporary Garden Villa at Indiranagar">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Rent · Gated Villa · Verified</p>
+              <h3 class="card-title">Contemporary Garden Villa, Indiranagar</h3>
+              <p class="card-price">&#8377;95,000 / mo</p>
+              <p class="card-specs">3 BHK · 3 Baths · 3,200 sq ft</p>
+              <div class="card-footer">
+                <span class="card-location">Indiranagar, Bengaluru</span>
+                <a href="property-details.html#indiranagar-villa" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Card 3 -->
+          <article class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/hyderabad-house.jpg" alt="Luxury Hilltop Residence at Jubilee Hills">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Sale · Independent House · Featured</p>
+              <h3 class="card-title">Hilltop Residence, Jubilee Hills</h3>
+              <p class="card-price">&#8377;5.20 Cr</p>
+              <p class="card-specs">5 BHK · 6 Baths · 5,400 sq ft</p>
+              <div class="card-footer">
+                <span class="card-location">Jubilee Hills, Hyderabad</span>
+                <a href="property-details.html#jubilee-hills" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Buyers & Sellers Trust Key to Key -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">The Key to Key Standard</span>
+            <h2 class="section-title">Why Buyers &amp; Sellers Trust Us</h2>
+            <p class="section-subtitle">
+              We simplify every step of buying, renting, and selling homes with clear legal checks
+              and direct owner or advisor contact.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <p class="feature-index">01.</p>
+            <h3>Verified Title Deeds</h3>
+            <p>Every listing undergoes ownership verification and legal document screening before it appears on our marketplace.</p>
+          </div>
+          <div class="panel">
+            <p class="feature-index">02.</p>
+            <h3>Vastu &amp; Layout Clarity</h3>
+            <p>Clear floor areas, facing orientation, parking counts, and monthly maintenance figures are presented upfront with no surprises.</p>
+          </div>
+          <div class="panel">
+            <p class="feature-index">03.</p>
+            <h3>Direct Site Visit Booking</h3>
+            <p>Schedule in-person walkthroughs or live video calls directly with the listed advisor from any property details page.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seller Call-to-Action -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Sell or Rent Your Property?</h2>
+            <p>
+              Reach verified home buyers and tenants across India. Submit your property details
+              using our simple online listing form in just a few minutes.
+            </p>
+          </div>
+          <a href="sell.html" class="btn btn-accent">List Your Property</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Key to <span>Key</span></p>
+          <p>
+            A trusted Indian real estate marketplace connecting buyers, tenants, and sellers
+            with verified homes across Mumbai, Bengaluru, Gurugram, Hyderabad, and Chennai.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="buy.html">Buy Properties</a></li>
+            <li><a href="rent.html">Rent Properties</a></li>
+            <li><a href="sell.html">Sell Properties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul class="footer-links">
+            <li><a href="property-details.html">Property Details</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li>+91 98200 11223</li>
+            <li>hello@keytokey.in</li>
+            <li>Bandra West, Mumbai 400050</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Key to Key Real Estate. All rights reserved.</span>
+        <span>Built cleanly with semantic HTML5 and basic CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

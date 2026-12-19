@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Properties | Key to Key Real Estate</title>
+  <meta name="description" content="Submit your apartment, villa, builder floor, or plot to list for sale or rent on Key to Key.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand">Key to <span>Key</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home Page</a></li>
+          <li><a href="buy.html">Buy Properties</a></li>
+          <li><a href="rent.html">Rent Properties</a></li>
+          <li><a href="sell.html" class="active">Sell Properties</a></li>
+          <li><a href="property-details.html">Property Details</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Inner Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Sell or List Your Property</h1>
+        <p>
+          Complete the simple HTML form below to submit your home for sale or rent.
+          Our team reviews ownership documents before publishing your listing.
+        </p>
+      </div>
+    </section>
+
+    <!-- Form & Seller Guide Layout -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Pure CSS confirmation shown when form targets #listing-submitted -->
+        <div id="listing-submitted" class="success-banner">
+          <strong>Thank you!</strong> Your property listing form has been submitted for demo review.
+          In a live backend, these details would be saved to a database for advisor verification.
+        </div>
+
+        <div class="split-layout">
+
+          <!-- Left Column: Semantic HTML5 Property Form -->
+          <div class="panel">
+            <h2 class="section-title form-heading">Property Listing Form</h2>
+
+            <form action="#listing-submitted" method="get">
+
+              <fieldset>
+                <legend>1. Basic Information</legend>
+                <div class="form-group">
+                  <label for="prop-title">Listing Title</label>
+                  <input type="text" id="prop-title" name="title" placeholder="e.g. Sunlit 3 BHK Flat in Indiranagar" required>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="listing-purpose">Listing For</label>
+                    <select id="listing-purpose" name="purpose" required>
+                      <option value="sale">Sell Property</option>
+                      <option value="rent">Rent Property</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="prop-type">Property Type</label>
+                    <select id="prop-type" name="type" required>
+                      <option value="apartment">Apartment / Flat</option>
+                      <option value="villa">Gated Villa</option>
+                      <option value="builder-floor">Builder Floor</option>
+                      <option value="independent-house">Independent House</option>
+                      <option value="plot">Plot / Land</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="prop-price">Expected Price (in &#8377;)</label>
+                    <input type="number" id="prop-price" name="price" min="10000" placeholder="e.g. 18500000" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="prop-area">Area (sq ft)</label>
+                    <input type="number" id="prop-area" name="area" min="200" placeholder="e.g. 2150" required>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="prop-beds">Bedrooms</label>
+                    <input type="number" id="prop-beds" name="beds" min="0" max="15" value="3">
+                  </div>
+                  <div class="form-group">
+                    <label for="prop-baths">Bathrooms</label>
+                    <input type="number" id="prop-baths" name="baths" min="0" max="15" value="3">
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>2. Location &amp; Amenities</legend>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="prop-city">City</label>
+                    <input type="text" id="prop-city" name="city" placeholder="e.g. Mumbai" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="prop-locality">Neighborhood / Locality</label>
+                    <input type="text" id="prop-locality" name="locality" placeholder="e.g. Bandra West" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="prop-description">Property Description</label>
+                  <textarea id="prop-description" name="description" placeholder="Describe facing direction, flooring, nearby schools, metro access, and parking..." required></textarea>
+                </div>
+
+                <p class="label-heading">Select Key Amenities:</p>
+                <div class="checkbox-grid">
+                  <label class="checkbox-item"><input type="checkbox" name="amenities" value="vastu"> Vastu Compliant</label>
+                  <label class="checkbox-item"><input type="checkbox" name="amenities" value="parking"> Covered Parking</label>
+                  <label class="checkbox-item"><input type="checkbox" name="amenities" value="power"> Power Backup</label>
+                  <label class="checkbox-item"><input type="checkbox" name="amenities" value="security"> 24/7 Security</label>
+                  <label class="checkbox-item"><input type="checkbox" name="amenities" value="gym"> Clubhouse &amp; Gym</label>
+                  <label class="checkbox-item"><input type="checkbox" name="amenities" value="pool"> Swimming Pool</label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>3. Owner / Advisor Contact</legend>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="owner-name">Full Name</label>
+                    <input type="text" id="owner-name" name="ownerName" placeholder="e.g. Priya Nair" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="owner-phone">Phone Number</label>
+                    <input type="tel" id="owner-phone" name="ownerPhone" placeholder="+91 98200 00000" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="owner-email">Email Address</label>
+                  <input type="email" id="owner-email" name="ownerEmail" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="prop-photo">Upload Property Photos</label>
+                  <input type="file" id="prop-photo" name="photos" accept="image/*" multiple>
+                </div>
+              </fieldset>
+
+              <button type="submit" class="btn btn-accent">Submit Property Listing</button>
+            </form>
+          </div>
+
+          <!-- Right Column: Seller Tips -->
+          <aside class="panel">
+            <h3>3 Simple Steps to Sell Faster</h3>
+            <ol class="step-list mt-md mb-xl">
+              <li><strong>Submit details accurately</strong> — Include exact carpet area, age of building, and realistic asking price.</li>
+              <li><strong>Add clear daylight photos</strong> — Show living room, kitchen, bedrooms, and exterior view.</li>
+              <li><strong>Respond promptly to visits</strong> — Confirmed tours help close verified deals much faster.</li>
+            </ol>
+
+            <h3>Keep Ready for Verification</h3>
+            <ul class="clean-list mt-md">
+              <li>Property title deed or sale agreement copy</li>
+              <li>Latest municipal property tax receipt</li>
+              <li>Society maintenance statement</li>
+              <li>Occupancy certificate (for new apartments)</li>
+            </ul>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Key to <span>Key</span></p>
+          <p>
+            A trusted Indian real estate marketplace connecting buyers, tenants, and sellers
+            with verified homes across Mumbai, Bengaluru, Gurugram, Hyderabad, and Chennai.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="buy.html">Buy Properties</a></li>
+            <li><a href="rent.html">Rent Properties</a></li>
+            <li><a href="sell.html">Sell Properties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul class="footer-links">
+            <li><a href="property-details.html">Property Details</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li>+91 98200 11223</li>
+            <li>hello@keytokey.in</li>
+            <li>Bandra West, Mumbai 400050</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Key to Key Real Estate. All rights reserved.</span>
+        <span>Built cleanly with semantic HTML5 and basic CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

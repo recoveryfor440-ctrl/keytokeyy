@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Properties | Key to Key Real Estate</title>
+  <meta name="description" content="Explore verified homes, apartments, builder floors, independent houses, and plots available to buy across India.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand">Key to <span>Key</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home Page</a></li>
+          <li><a href="buy.html" class="active">Buy Properties</a></li>
+          <li><a href="rent.html">Rent Properties</a></li>
+          <li><a href="sell.html">Sell Properties</a></li>
+          <li><a href="property-details.html">Property Details</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Inner Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Buy Verified Properties</h1>
+        <p>
+          Explore handpicked apartments, builder floors, independent houses, and approved plots
+          with clear title deeds across India's top residential cities.
+        </p>
+      </div>
+    </section>
+
+    <!-- Search & Listings Section -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Filter Form (Basic HTML) -->
+        <form action="#listings" method="get" class="filter-bar">
+          <div class="form-group">
+            <label for="buy-city">City or Locality</label>
+            <input type="text" id="buy-city" name="city" placeholder="Mumbai, Gurugram, Hyderabad...">
+          </div>
+          <div class="form-group">
+            <label for="buy-type">Property Type</label>
+            <select id="buy-type" name="type">
+              <option value="all">All Types</option>
+              <option value="apartment">Apartment / Flat</option>
+              <option value="builder-floor">Builder Floor</option>
+              <option value="independent-house">Independent House</option>
+              <option value="plot">Plot / Land</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="buy-budget">Maximum Budget</label>
+            <select id="buy-budget" name="budget">
+              <option value="any">Any Budget</option>
+              <option value="1cr">Up to &#8377;1 Cr</option>
+              <option value="2cr">Up to &#8377;2 Cr</option>
+              <option value="4cr">Up to &#8377;4 Cr</option>
+              <option value="6cr">Up to &#8377;6 Cr</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Filter Results</button>
+        </form>
+
+        <!-- Property Grid -->
+        <div id="listings" class="grid-2">
+
+          <!-- Buy Card 1 -->
+          <article id="bandra-card" class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/bandra-sky-suite.jpg" alt="Sea-Facing Luxury Sky Suite at Bandra Promenade">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Sale · Apartment / Flat · Vastu Compliant</p>
+              <h2 class="card-title">Sea-Facing Luxury Sky Suite at Bandra Promenade</h2>
+              <p class="card-price">&#8377;3.85 Cr</p>
+              <p class="card-specs">4 BHK · 4 Baths · 2,850 sq ft · Built 2023</p>
+              <div class="card-footer">
+                <span class="card-location">Carter Road, Bandra West, Mumbai</span>
+                <a href="property-details.html#bandra-suite" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Buy Card 2 -->
+          <article id="gurugram-card" class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/gurugram-floor.jpg" alt="High-Rise Builder Floor in Golf Course Road Gurugram">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Sale · Builder Floor · Hot Listing</p>
+              <h2 class="card-title">High-Rise Builder Floor at Golf Course Road</h2>
+              <p class="card-price">&#8377;1.85 Cr</p>
+              <p class="card-specs">3 BHK · 3 Baths · 2,150 sq ft · Built 2021</p>
+              <div class="card-footer">
+                <span class="card-location">Sector 54, Golf Course Road, Gurugram</span>
+                <a href="property-details.html#gurugram-floor" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Buy Card 3 -->
+          <article id="hyderabad-card" class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/hyderabad-house.jpg" alt="Luxury Hilltop Residence at Jubilee Hills Hyderabad">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Sale · Independent House · Featured</p>
+              <h2 class="card-title">Luxury Hilltop Residence at Jubilee Hills</h2>
+              <p class="card-price">&#8377;5.20 Cr</p>
+              <p class="card-specs">5 BHK · 6 Baths · 5,400 sq ft · Built 2024</p>
+              <div class="card-footer">
+                <span class="card-location">Road No. 36, Jubilee Hills, Hyderabad</span>
+                <a href="property-details.html#jubilee-hills" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Buy Card 4 (Styled CSS Graphic Card for Plot) -->
+          <article id="plot-card" class="property-card">
+            <div class="card-image-wrap">
+              <div class="plot-visual">
+                <strong>2,400 sq ft Gated Plot</strong>
+                <span>BIAPPA Approved · East &amp; North Facing Options</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Sale · Plot / Land · Price Drop</p>
+              <h2 class="card-title">Vastu Compliant Plot at Devanahalli Aeropolis</h2>
+              <p class="card-price">&#8377;85 Lakhs</p>
+              <p class="card-specs">2,400 sq ft Plot · 40 ft Wide Roads · Immediate Registration</p>
+              <div class="card-footer">
+                <span class="card-location">Near Airport, Devanahalli, Bengaluru</span>
+                <a href="contact.html" class="btn btn-outline">Enquire Now</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Comparison Table (Semantic HTML Table) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Quick Comparison</span>
+            <h2 class="section-title">Compare Properties for Sale</h2>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Property Name</th>
+                <th>City</th>
+                <th>Type</th>
+                <th>Area</th>
+                <th>Price</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bandra Sky Suite</td>
+                <td>Mumbai</td>
+                <td>Apartment / Flat</td>
+                <td>2,850 sq ft</td>
+                <td>&#8377;3.85 Cr</td>
+                <td><a href="property-details.html#bandra-suite" class="text-link">View</a></td>
+              </tr>
+              <tr>
+                <td>Golf Course Road Floor</td>
+                <td>Gurugram</td>
+                <td>Builder Floor</td>
+                <td>2,150 sq ft</td>
+                <td>&#8377;1.85 Cr</td>
+                <td><a href="property-details.html#gurugram-floor" class="text-link">View</a></td>
+              </tr>
+              <tr>
+                <td>Jubilee Hills Residence</td>
+                <td>Hyderabad</td>
+                <td>Independent House</td>
+                <td>5,400 sq ft</td>
+                <td>&#8377;5.20 Cr</td>
+                <td><a href="property-details.html#jubilee-hills" class="text-link">View</a></td>
+              </tr>
+              <tr>
+                <td>Devanahalli Aeropolis Plot</td>
+                <td>Bengaluru</td>
+                <td>Plot / Land</td>
+                <td>2,400 sq ft</td>
+                <td>&#8377;85 Lakhs</td>
+                <td><a href="contact.html" class="text-link">Enquire</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Key to <span>Key</span></p>
+          <p>
+            A trusted Indian real estate marketplace connecting buyers, tenants, and sellers
+            with verified homes across Mumbai, Bengaluru, Gurugram, Hyderabad, and Chennai.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="buy.html">Buy Properties</a></li>
+            <li><a href="rent.html">Rent Properties</a></li>
+            <li><a href="sell.html">Sell Properties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul class="footer-links">
+            <li><a href="property-details.html">Property Details</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li>+91 98200 11223</li>
+            <li>hello@keytokey.in</li>
+            <li>Bandra West, Mumbai 400050</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Key to Key Real Estate. All rights reserved.</span>
+        <span>Built cleanly with semantic HTML5 and basic CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

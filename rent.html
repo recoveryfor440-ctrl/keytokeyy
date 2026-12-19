@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent Properties | Key to Key Real Estate</title>
+  <meta name="description" content="Find verified villas, beachfront homes, and luxury apartments available for rent across India.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand">Key to <span>Key</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home Page</a></li>
+          <li><a href="buy.html">Buy Properties</a></li>
+          <li><a href="rent.html" class="active">Rent Properties</a></li>
+          <li><a href="sell.html">Sell Properties</a></li>
+          <li><a href="property-details.html">Property Details</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Inner Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Rent Verified Properties</h1>
+        <p>
+          Move into thoughtfully designed villas, coastal homes, and modern city apartments
+          with transparent monthly rent and maintenance terms.
+        </p>
+      </div>
+    </section>
+
+    <!-- Rental Search & Cards -->
+    <section class="section">
+      <div class="container">
+
+        <form action="#rental-list" method="get" class="filter-bar">
+          <div class="form-group">
+            <label for="rent-city">Preferred City</label>
+            <input type="text" id="rent-city" name="city" placeholder="Bengaluru, Chennai, Mumbai...">
+          </div>
+          <div class="form-group">
+            <label for="rent-bhk">Configuration</label>
+            <select id="rent-bhk" name="bhk">
+              <option value="any">Any BHK</option>
+              <option value="2">2 BHK</option>
+              <option value="3">3 BHK</option>
+              <option value="4">4 BHK</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rent-budget">Monthly Rent</label>
+            <select id="rent-budget" name="budget">
+              <option value="any">Any Rent</option>
+              <option value="75k">Up to &#8377;75,000 / mo</option>
+              <option value="1lakh">Up to &#8377;1,00,000 / mo</option>
+              <option value="1.5lakh">Up to &#8377;1,50,000 / mo</option>
+              <option value="2.5lakh">Up to &#8377;2,50,000 / mo</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Find Rentals</button>
+        </form>
+
+        <div id="rental-list" class="grid-3">
+
+          <!-- Rental Card 1 -->
+          <article id="indiranagar-card" class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/indiranagar-villa.jpg" alt="Contemporary Garden Villa in Indiranagar Bengaluru">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Rent · Gated Villa · Verified</p>
+              <h2 class="card-title">Contemporary Garden Villa, Indiranagar</h2>
+              <p class="card-price">&#8377;95,000 / mo</p>
+              <p class="card-specs">3 BHK · 3.5 Baths · 3,200 sq ft · Maintenance &#8377;7,500</p>
+              <div class="card-footer">
+                <span class="card-location">Indiranagar, Bengaluru</span>
+                <a href="property-details.html#indiranagar-villa" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Rental Card 2 -->
+          <article id="ecr-card" class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/chennai-beach-villa.jpg" alt="ECR Beachfront Villa Rental in Injambakkam Chennai">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Rent · Beachfront Villa · Furnished</p>
+              <h2 class="card-title">ECR Beachfront Villa, Injambakkam</h2>
+              <p class="card-price">&#8377;1.40 Lakhs / mo</p>
+              <p class="card-specs">4 BHK · 4 Baths · 3,800 sq ft · Splash Pool</p>
+              <div class="card-footer">
+                <span class="card-location">East Coast Road, Chennai</span>
+                <a href="property-details.html#ecr-villa" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Rental Card 3 -->
+          <article class="property-card">
+            <div class="card-image-wrap">
+              <img src="images/bandra-sky-suite.jpg" alt="Corporate Lease Sky Suite in Bandra West Mumbai">
+            </div>
+            <div class="card-body">
+              <p class="card-meta">For Rent · Corporate Lease · Sea View</p>
+              <h2 class="card-title">Furnished Sky Suite, Bandra West</h2>
+              <p class="card-price">&#8377;2.25 Lakhs / mo</p>
+              <p class="card-specs">4 BHK · 4 Baths · 2,850 sq ft · 2 Covered Parking</p>
+              <div class="card-footer">
+                <span class="card-location">Bandra West, Mumbai</span>
+                <a href="property-details.html#bandra-suite" class="btn btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How Renting Works & Tenant Checklist -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid-2">
+          <div class="panel">
+            <h3>How Renting Works</h3>
+            <ol class="step-list">
+              <li>Browse verified rental homes and compare monthly rent and maintenance charges.</li>
+              <li>Open Property Details to review full amenities, parking, and house rules.</li>
+              <li>Schedule an in-person visit or live video walkthrough using the booking form.</li>
+              <li>Complete agreement verification directly with the homeowner or advisor.</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>Documents Needed for Lease</h3>
+            <ul class="clean-list">
+              <li>Government-issued photo identification (Aadhaar or Passport).</li>
+              <li>Employment letter or business registration proof.</li>
+              <li>Security deposit receipt agreed with the property owner.</li>
+              <li>Signed rental agreement copy for society onboarding.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Key to <span>Key</span></p>
+          <p>
+            A trusted Indian real estate marketplace connecting buyers, tenants, and sellers
+            with verified homes across Mumbai, Bengaluru, Gurugram, Hyderabad, and Chennai.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="buy.html">Buy Properties</a></li>
+            <li><a href="rent.html">Rent Properties</a></li>
+            <li><a href="sell.html">Sell Properties</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul class="footer-links">
+            <li><a href="property-details.html">Property Details</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li>+91 98200 11223</li>
+            <li>hello@keytokey.in</li>
+            <li>Bandra West, Mumbai 400050</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Key to Key Real Estate. All rights reserved.</span>
+        <span>Built cleanly with semantic HTML5 and basic CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
